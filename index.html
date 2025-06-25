@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="encabezado"> <!-- Encabezado de la página -->
+        <div class="encabezado__logo"> <!-- Logo de la tienda -->
+            <img src="https://img.freepik.com/vector-premium/logotipo-supermercado_23-2148459011.jpg?semt=ais_items_boosted&w=740" alt="Logo Tienda" />
+        </div>
+        <nav class="navegacion"> <!-- Navegación principal -->
+            <a href="#" class="navegacion__enlace">Inicio</a>
+            <a href="#" class="navegacion__enlace">Productos</a>
+            <a href="#" class="navegacion__enlace">Ofertas</a>
+            <a href="#" class="navegacion__enlace">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenido-principal"> <!-- Contenido principal de la página -->
+        <section class="hero"> <!-- Sección hero -->
+            <h1 class="hero__titulo">Bienvenido a Nuestra Tienda</h1>
+            <p class="hero__subtitulo">Los mejores productos a precios increíbles</p>
+            <p class="hero__enlace"><a href="#productos" class="hero__enlace-boton">Ver Productos Destacados</a></p> <!-- Enlace a productos destacados -->
+        </section>
+
+        <section class="productos-destacados" id="productos"> <!-- Sección de productos destacados -->
+            <h2 class="productos-destacados__titulo">Productos Destacados</h2>
+            <div class="productos-destacados__lista"> <!-- Lista de productos destacados -->
+                <article class="tarjeta-producto"> <!-- Tarjeta de producto -->
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_789585-MLA84847521195_052025-O.webp" alt="Producto 1" class="tarjeta-producto__imagen" />
+                    <h3 class="tarjeta-producto__titulo">Producto 1</h3>
+                    <p class="tarjeta-producto__precio">$100.000</p>
+                    <button class="tarjeta-producto__boton">Agregar al Carrito</button>
+                </article>
+                <article class="tarjeta-producto"> <!-- Segunda tarjeta de producto -->
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_934137-MCO43846704769_102020-O.webp" alt="Producto 2" class="tarjeta-producto__imagen" />
+                    <h3 class="tarjeta-producto__titulo">Producto 2</h3>
+                    <p class="tarjeta-producto__precio">$120.000</p>
+                    <button class="tarjeta-producto__boton">Agregar al Carrito</button>
+                </article>
+                <article class="tarjeta-producto"> <!-- Tercera tarjeta de producto -->
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_751116-MLA82928160711_032025-O.webp" alt="Producto 3" class="tarjeta-producto__imagen" />
+                    <h3 class="tarjeta-producto__titulo">Producto 3</h3>
+                    <p class="tarjeta-producto__precio">$3.000.000</p>
+                    <button class="tarjeta-producto__boton">Agregar al Carrito</button>
+                </article>
+                <article class="tarjeta-producto"> <!-- Tercera tarjeta de producto -->
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_653789-MLU78394894378_082024-O.webp" alt="Producto 4" class="tarjeta-producto__imagen" />
+                    <h3 class="tarjeta-producto__titulo">Producto 4</h3>
+                    <p class="tarjeta-producto__precio">$300.000</p>
+                    <button class="tarjeta-producto__boton">Agregar al Carrito</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="ofertas"> <!-- Sección de ofertas especiales -->
+            <h2 class="ofertas__titulo">Ofertas Especiales</h2>
+            <div class="ofertas__lista"> <!-- Lista de ofertas -->
+                <article class="tarjeta-oferta"> <!-- Tarjeta de oferta -->
+                    <h3 class="tarjeta-oferta__titulo">Descuento del 20%</h3>
+                    <p class="tarjeta-oferta__descripcion">En todos los productos de la categoría A.</p>
+                    <a href="#" class="tarjeta-oferta__cta">Ver Ofertas</a>
+                </article>
+                <article class="tarjeta-oferta"> <!-- Segunda tarjeta de oferta -->
+                    <h3 class="tarjeta-oferta__titulo">Envío Gratis</h3>
+                    <p class="tarjeta-oferta__descripcion">En compras superiores a $50.</p>
+                    <a href="#" class="tarjeta-oferta__cta">Ver Más</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-de-pagina"> <!-- Pie de página -->
+        <p class="pie-de-pagina__texto">&copy; 2025 Tienda Online. Todos los derechos reservados.</p> <!-- Texto del pie de página -->
+    </footer>
+</body>
+</html>
