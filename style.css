@@ -1,0 +1,236 @@
+/* === Estilos base (Desktop First) === */
+:root {
+    --color-fondo: #f4f4f4; /* Color de fondo de la página */
+    --color-encabezado: #3a3a3a; /* Color de fondo del encabezado (rojo oscuro) */
+    --color-hero-fondo: #cacaca49; /* Color de fondo de la sección hero (rojo claro) */
+    --color-texto: #333; /* Color del texto */
+    --color-precio: #686868; /* Color del precio (rojo oscuro) */
+    --color-boton: #28a745; /* Color de fondo del botón (verde) */
+    --color-boton-hover: #218838; /* Color de fondo del botón al pasar el ratón */
+    --color-oferta-boton: #3d3b3b; /* Color de fondo del botón de oferta (rojo oscuro) */
+    --color-texto-blanco: #ffffff; /* Color del texto blanco */
+}
+
+* {
+    margin: 0; /* Elimina el margen por defecto de todos los elementos */
+    padding: 0; /* Elimina el padding por defecto de todos los elementos */
+    box-sizing: border-box; /* Incluye el padding y el borde en el ancho y alto total de los elementos */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Define la fuente del cuerpo */
+    background-color: var(--color-fondo); /* Color de fondo de la página */
+    color: var(--color-texto); /* Color del texto */
+}
+
+.encabezado {
+    background-color: var(--color-encabezado); /* Color de fondo del encabezado */
+    color: var(--color-texto-blanco); /* Color del texto en el encabezado */
+    padding: 1em; /* Espaciado interno del encabezado */
+    text-align: center; /* Centra el texto en el encabezado */
+}
+
+.encabezado__logo img {
+    max-width: 150px; /* Ancho máximo del logo */
+}
+
+.navegacion {
+    margin-top: 1em; /* Margen superior para la navegación */
+    
+
+}
+
+.navegacion__enlace {
+    color: var(--color-texto-blanco); /* Color del texto de los enlaces de navegación */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    margin: 0 1em; /* Margen horizontal entre los enlaces */
+    transform: 0.2s;
+}
+
+.navegacion__enlace:hover {
+    text-decoration: underline; /* Subraya el enlace al pasar el ratón */
+}
+
+.contenido-principal {
+    max-width: 1200px; /* Ancho máximo del contenido principal */
+    margin: 2em auto; /* Margen superior e inferior de 2em y centrado horizontal */
+    padding: 1em; /* Espaciado interno del contenido principal */
+    background-color: var(--color-texto-blanco); /* Color de fondo del contenido principal */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Sombra del contenido principal */
+}
+
+.hero {
+    text-align: center; /* Centra el texto en la sección hero */
+    padding: 2em 0; /* Espaciado interno vertical */
+    background-color: var(--color-hero-fondo); /* Color de fondo de la sección hero */
+    border-radius: 8px; /* Bordes redondeados */
+    margin-bottom: 2em; /* Margen inferior de la sección hero */
+}
+
+.hero__titulo {
+    font-size: 2.5rem; /* Tamaño de fuente del título */
+    margin-bottom: 0.5em; /* Margen inferior del título */
+}
+
+.hero__subtitulo {
+    font-size: 1.2rem; /* Tamaño de fuente del subtítulo */
+    margin-bottom: 1em; /* Margen inferior del subtítulo */
+}
+
+.hero__enlace {
+    font-size: 1.2rem; /* Tamaño de fuente del enlace */
+}
+
+.hero__enlace-boton {
+    padding: 0.5em 1em; /* Espaciado interno del enlace */
+    background-color: var(--color-encabezado); /* Color de fondo del enlace */
+    color: var(--color-texto-blanco); /* Color del texto del enlace */
+    text-decoration: none; /* Elimina el subrayado del enlace */
+    border-radius: 5px; /* Bordes redondeados del enlace */
+}
+
+.productos-destacados {
+    margin: 0 auto;
+    margin-bottom: 2em; /* Margen inferior de la sección de productos destacados */
+}
+
+.productos-destacados__titulo {
+    font-size: 2rem; /* Tamaño de fuente del título de productos destacados */
+    margin-bottom: 1em; /* Margen inferior del título */
+}
+
+.productos-destacados__lista {
+    overflow: hidden; /* Contiene los elementos flotantes */
+}
+
+
+.tarjeta-producto {
+    background-color: var(--color-texto-blanco); /* Color de fondo de la tarjeta del producto */
+    border: 1px solid #ddd; /* Borde de la tarjeta del producto */
+    border-radius: 5px; /* Bordes redondeados de la tarjeta */
+    padding: 1em; /* Espaciado interno de la tarjeta */
+    text-align: center; /* Centra el texto en la tarjeta */
+    width: 40%; /* Ancho de la tarjeta del producto */
+    margin: 1.5%; /* Margen alrededor de la tarjeta */
+    float: left; /* Flota las tarjetas a la izquierda */
+
+}
+
+.tarjeta-producto__imagen {
+    
+    width: 150px; /* Ancho máximo de la imagen del producto */
+    height: 150px; /* Altura automática para mantener la proporción */
+}
+
+.tarjeta-producto__titulo {
+    margin: 0.5em 0; /* Margen vertical del título del producto */
+}
+
+.tarjeta-producto__precio {
+    font-size: 1.5rem; /* Tamaño de fuente del precio */
+    color: var(--color-precio); /* Color del precio */
+}
+
+.tarjeta-producto__boton {
+    padding: 0.5em 1em; /* Espaciado interno del botón */
+    background-color: var(--color-boton); /* Color de fondo del botón */
+    color: var(--color-texto-blanco); /* Color del texto del botón */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados del botón */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+}
+
+.tarjeta-producto__boton:hover {
+    background-color: var(--color-boton-hover); /* Color de fondo del botón al pasar el ratón */
+}
+
+.ofertas {
+    margin-bottom: 2em; /* Margen inferior de la sección de ofertas */
+}
+
+.ofertas__titulo {
+    font-size: 2rem; /* Tamaño de fuente del título de ofertas */
+    margin-bottom: 1em; /* Margen inferior del título */
+}
+
+.ofertas__lista {
+    overflow: hidden; /* Contiene los elementos flotantes */
+}
+
+.tarjeta-oferta {
+    background-color: var(--color-texto-blanco); /* Color de fondo de la tarjeta de oferta */
+    border: 1px solid #ddd; /* Borde de la tarjeta de oferta */
+    border-radius: 5px; /* Bordes redondeados de la tarjeta */
+    padding: 1em; /* Espaciado interno de la tarjeta */
+    text-align: center; /* Centra el texto en la tarjeta */
+    width: 45%; /* Ancho de la tarjeta de oferta */
+    margin: 2.5%; /* Margen alrededor de la tarjeta */
+    float: left; /* Flota las tarjetas a la izquierda */
+}
+
+.tarjeta-oferta__titulo {
+    font-size: 1.5rem; /* Tamaño de fuente del título de la oferta */
+    margin-bottom: 0.5em; /* Margen inferior del título */
+}
+
+.tarjeta-oferta__descripcion {
+    margin-bottom: 1em; /* Margen inferior de la descripción */
+}
+
+.tarjeta-oferta__cta {
+    padding: 0.5em 1em; /* Espaciado interno del botón */
+    background-color: var(--color-oferta-boton); /* Color de fondo del botón de oferta */
+    color: var(--color-texto-blanco); /* Color del texto del botón */
+    text-decoration: none; /* Elimina el subrayado del botón */
+    border-radius: 5px; /* Bordes redondeados del botón */
+}
+
+.pie-de-pagina {
+    background-color: #333; /* Color de fondo del pie de página */
+    color: var(--color-texto-blanco); /* Color del texto en el pie de página */
+    text-align: center; /* Centra el texto en el pie de página */
+    padding: 1em; /* Espaciado interno del pie de página */
+    margin-top: 2em; /* Margen superior del pie de página */
+}
+
+.pie-de-pagina__texto {
+    margin: 0; /* Elimina el margen del texto del pie de página */
+}
+.tarjeta-producto,
+.tarjeta-oferta {
+    width: 45%; /* Ancho de las tarjetas en tabletas */
+    margin: 2.5%; /* Margen alrededor de las tarjetas */
+}
+.navegacion__enlace:hover{
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.2s;
+}
+/* === Media Queries === */
+
+/* Pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+    .tarjeta-producto,
+    .tarjeta-oferta {
+        width: 45%; /* Ancho de las tarjetas en tabletas */
+        margin: 2.5%; /* Margen alrededor de las tarjetas */
+    }
+}
+
+/* Pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+    .tarjeta-producto,
+    .tarjeta-oferta {
+        width: 100%; /* Ancho de las tarjetas en móviles */
+        margin: 1em auto; /* Margen automático para centrar */
+    }
+
+    .hero__titulo {
+        font-size: 2rem; /* Tamaño de fuente del título en móviles */
+    }
+
+    .hero__subtitulo {
+        font-size: 1rem; /* Tamaño de fuente del subtítulo en móviles */
+    }
+}
